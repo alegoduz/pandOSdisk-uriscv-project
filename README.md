@@ -1,6 +1,6 @@
 # PandOSdisk uRisc-V project
 
-To compile the project:
+Compile the project:
 ```bash
 cmake -B build
 cmake --build build
